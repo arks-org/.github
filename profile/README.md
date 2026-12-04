@@ -1,4 +1,4 @@
-![ARK persistent identifier repos](https://github.com/arks-org/.github/blob/main/images/storied-arks.png) 
+![ARK persistent identifier repos](https://github.com/arks-org/.github/blob/main/profile/images/storied-arks.png) 
 
 * [Repo supporting public-facing ARK Alliance website](https://github.com/arks-org/arks.github.io) via GithHub Pages
 * [Repo holding the ARK technical specification](https://github.com/arks-org/arkspec) as an Internet=Draft
