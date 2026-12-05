@@ -8,8 +8,16 @@
 * [N2T resolver](https://github.com/CDLUC3/N2T) and [arks.org subresolver](https://github.com/CDLUC3/arksorg-site)
 * [N2T.net+arks.org (N2A) resolver roadmap issues and feature requests](https://github.com/CDLUC3/arks-n2t-roadmap)
 
-[ARKs](https://arks.org) serve as persistent identifiers, or stable, trusted references for information objects. Among other things, they aim to be web addresses (URLs) that don’t return 404 Page Not Found errors. The ARK Alliance is an open global community supporting the ARK infrastructure on behalf of research and scholarship.
+[ARKs](https://arks.org) serve as persistent identifiers, or stable, trusted references for information objects. 
+Among other things, they aim to be web addresses (URLs) that don’t return 404 Page Not Found errors. 
+The ARK Alliance is an open global community supporting the ARK infrastructure on behalf of research and scholarship.
 
-We encourage you to observe and learn, as well as to ask questions, help fellow community members, offer feedback, get involved in a [working group](https://arks.org/community/groups/), and use GitHub to file issues and pull requests. 
+### How to engage
+
+We encourage you to observe and learn, as well as to ask questions, help fellow community members, offer feedback, get 
+involved in a [working group](https://arks.org/community/groups/), and use GitHub to file issues and pull requests. 
+Discussions and announcements occur on our mailing lists ([english](https://groups.google.com/g/arks-forum), 
+[français](https://framalistes.org/sympa/info/arks-forum-fr), [español/português](https://groups.google.com/g/arks-forum-ib)),
+social media, and [Zulip](https://arks-org.zulipchat.com/) chat.
 
 By participating, you are expected to uphold our [Code of Conduct](https://arks.org/about/ark-community-code-of-conduct/).
