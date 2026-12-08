@@ -1,12 +1,13 @@
-![ARK persistent identifier repos](https://github.com/arks-org/.github/blob/main/profile/images/storied-arks.png) 
+![Some ancient legends of arks-to-the-rescue during great floods: Noah (Abrahamic religions), Nanabush (Anishinaabe), Manu (Hindu), Utnapishtim (Mesopotamian), Deucalion (Greek)](https://github.com/arks-org/.github/blob/main/profile/images/legendary-arks.png "Some ancient legends of arks-to-the-rescue during great floods: Noah (Abrahamic religions), Nanabush (Anishinaabe), Manu (Hindu), Utnapishtim (Mesopotamian), Deucalion (Greek)") 
 ---
 ### Repositories supporting ARK (Archival Resource Key) infrastructure
-* [Public-facing website](https://github.com/arks-org/arks.github.io) via GithHub Pages
-* [ARK technical specification as an Internet Draft](https://github.com/arks-org/arkspec) 
-* [NAAN registry of ARK organizations](https://github.com/CDLUC3/naan_reg_priv), restricted to NAAN curator working group
-* [ARKA (ARK Alliance) working group wikis](https://github.com/arks-org/arks.github.io/wiki)
-* [N2T resolver](https://github.com/CDLUC3/N2T) and [arks.org subresolver](https://github.com/CDLUC3/arksorg-site)
 * [N2T.net+arks.org (N2A) resolver roadmap issues and feature requests](https://github.com/CDLUC3/arks-n2t-roadmap)
+* [Public-facing website](https://github.com/arks-org/arks.github.io) via GithHub Pages
+* [NAAN registry of ARK organizations](https://github.com/CDLUC3/naan_reg_priv), restricted to NAAN curator working group
+* [ARK technical specification as an Internet Draft](https://github.com/arks-org/arkspec) 
+* [ARKA (ARK Alliance) working group wikis](https://github.com/arks-org/arks.github.io/wiki)
+* [N2T resolver](https://github.com/CDLUC3/N2T)
+* [arks.org subresolver](https://github.com/CDLUC3/arksorg-site)
 
 [ARKs](https://arks.org) serve as persistent identifiers, or stable, trusted references for information objects. 
 Among other things, they aim to be web addresses (URLs) that don’t return 404 Page Not Found errors. 
