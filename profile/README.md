@@ -1,6 +1,6 @@
 ![Some ancient legends of arks-to-the-rescue during great floods: Noah (Abrahamic religions), Nanabush (Anishinaabe), Manu (Hindu), Utnapishtim (Mesopotamian), Deucalion (Greek)](https://github.com/arks-org/.github/blob/main/profile/images/legendary-arks.png "Some ancient legends of arks-to-the-rescue during great floods: Noah (Abrahamic religions), Nanabush (Anishinaabe), Manu (Hindu), Utnapishtim (Mesopotamian), Deucalion (Greek)") 
 ---
-### Repositories comprising the ARK (Archival Resource Key) infrastructure
+### Repositories comprising the global ARK (Archival Resource Key) infrastructure
 * [N2T.net+arks.org (N2A) resolver roadmap issues and feature requests](https://github.com/CDLUC3/arks-n2t-roadmap)
 * [Public-facing website](https://github.com/arks-org/arks.github.io) via GithHub Pages
 * [NAAN registry of ARK organizations](https://github.com/CDLUC3/naan_reg_priv), restricted to NAAN curator working group
